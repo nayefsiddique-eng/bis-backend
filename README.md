@@ -8,6 +8,23 @@ Production-ready backend API providing BIS document intelligence, compliance che
 
 ---
 
+<!-- portfolio-project-index -->
+## Engineering at a glance
+
+*Document processing API · OCR · Resource-aware translation*
+
+| Process | Translate | Verify |
+| :--- | :--- | :--- |
+| Extract and structure uploaded documents. [Source](app) | Use provider abstraction and lazy model loading. [Source](app) | Exercise endpoints and integration paths with tests. [Source](tests) |
+
+**Explore the repository**
+
+[Application source](app) · [Technical notes](docs) · [Test suite](tests) · [Environment template](.env.example) · [Dependencies](requirements.txt)
+
+**Verification and scope:** The documented test suite uses mocked inference. Real translation quality, memory usage and inference latency require evaluation with actual model weights.
+
+---
+
 ## Multilingual Translation Architecture (AI4Bharat IndicTrans2)
 
 The backend features a unified `TranslationService` with clean provider abstraction:
