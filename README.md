@@ -3,13 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="#problem-statement">Problem</a> ·
-  <a href="#proposed-solution">Solution</a> ·
-  <a href="#core-capabilities">Capabilities</a> ·
-  <a href="#system-architecture">Architecture</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#testing--evaluation">Testing</a> ·
-  <a href="#security-considerations">Security</a>
+  <a href="#system-architecture-overview">Overview</a> ·
+  <a href="#system-architecture-overview">Architecture</a> ·
+  <a href="#api-testing-verification">Benchmarks</a> ·
+  <a href="#deployment-setup-guide">Quickstart</a> ·
+  <a href="#security-contribution-governance">Security</a>
 </p>
 
 ---
