@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/obsidian-banner.svg" alt="BIS BACKEND — Document intelligence services" width="100%"/>
+</p>
+
 # SIH 2026 – AI-Powered Intelligent Assistant for Indian Standards (BIS) Backend
 
 Production-ready backend API providing BIS document intelligence, compliance checking, OCR, multilingual translation (AI4Bharat IndicTrans2 & BHASHINI), flashcards, and live document scanning.
